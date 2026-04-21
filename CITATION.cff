@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Sequential KV Cache Compression via Probabilistic Language Tries: Beyond the Per-Vector Shannon Limit"
+authors:
+  - family-names: Magarshak
+    given-names: Gregory
+    email: gmagarshak@faculty.ienyc.edu
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2604.15356"
+    description: arXiv preprint
+repository-code: "https://github.com/gmagarshak/sequential-kv-compression"
+abstract: >
+  We introduce sequential KV compression, a two-layer architecture that exploits
+  the sequential structure of transformer KV caches to achieve compression ratios
+  far beyond the per-vector Shannon limit proved by TurboQuant. The first layer
+  uses the PLT trie metric for probabilistic prefix deduplication across sessions;
+  the second layer uses predictive delta coding within sessions, achieving a
+  per-token entropy bound of H(KV_{t+1} | KV_{<=t}) <= H(token_{t+1} | token_{<=t}).
+keywords:
+  - KV cache compression
+  - transformer inference
+  - information theory
+  - probabilistic language tries
+  - speculative decoding
+license: MIT
+date-released: "2026-04-10"
+preferred-citation:
+  type: article
+  title: "Sequential KV Cache Compression via Probabilistic Language Tries: Beyond the Per-Vector Shannon Limit"
+  authors:
+    - family-names: Magarshak
+      given-names: Gregory
+  journal: "arXiv preprint arXiv:2604.15356"
+  year: 2026
+  url: "https://arxiv.org/abs/2604.15356"

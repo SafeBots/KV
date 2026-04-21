@@ -1,0 +1,20 @@
+# Core
+torch>=2.1.0
+transformers>=4.40.0
+numpy>=1.24.0
+
+# Experiments and notebooks
+datasets>=2.18.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
+
+# GGUF and Safetensors analysis adapters
+gguf>=0.6.0
+safetensors>=0.4.0
+huggingface_hub>=0.22.0
+
+# Inference engine adapters (install the ones you use)
+# pip install vllm
+# pip install sglang
+# pip install llama-cpp-python
+# pip install tensorrt-llm  (see NVIDIA docs for platform-specific install)
